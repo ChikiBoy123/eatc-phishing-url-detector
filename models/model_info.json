@@ -17,7 +17,6 @@
     "has_at_symbol",
     "has_ip_host",
     "num_subdomains",
-    "is_https",
     "has_https_token_in_path",
     "uses_url_shortener",
     "suspicious_tld",
@@ -26,7 +25,6 @@
     "has_port",
     "hostname_entropy",
     "longest_word_length",
-    "starts_with_www",
     "path_depth",
     "has_double_slash_redirect",
     "digit_letter_ratio_hostname"
@@ -37,6 +35,6 @@
     "precision": 0.8894,
     "recall": 0.8428,
     "f1": 0.8655,
-    "roc_auc": 0.9369
+    "roc_auc": 0.9358
   }
 }

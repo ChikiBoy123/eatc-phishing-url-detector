@@ -108,7 +108,7 @@ def run_eda(df: pd.DataFrame) -> None:
     # 5. Binary/rate feature prevalence by class
     rate_features = [
         "has_ip_host", "uses_url_shortener", "suspicious_tld",
-        "is_https", "has_https_token_in_path", "starts_with_www",
+        "has_https_token_in_path",
     ]
     prevalence = df.groupby("label_name")[rate_features].mean().T
     fig, ax = plt.subplots(figsize=(7, 4.5))

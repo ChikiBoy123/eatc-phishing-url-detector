@@ -12,7 +12,7 @@ InfoComm Technology, Diploma in Cybersecurity & Digital Forensics, Year 3 Semest
 |---|---|
 | **Author** | Louis Vanhoucke (S10266929F) |
 | **Submission** | Solo team |
-| **Live app** | _add your Streamlit Cloud URL here after deploying (see [Deployment](#deploying-to-streamlit-cloud) below)_ |
+| **Live app** |https://eatc-phishing-url-detector-2tpapp8qbqkdhmd2nwbqd9c.streamlit.app/|
 
 ---
 
@@ -61,7 +61,7 @@ plus the EDA charts in [`reports_assets/`](reports_assets).
 
 ## 4. Feature engineering
 
-All 27 features in [`src/features.py`](src/features.py) are computed purely from the
+All 25 features in [`src/features.py`](src/features.py) are computed purely from the
 URL string — the exact same function runs during training and inside the deployed
 app, so there is no train/inference skew. Highlights:
 
@@ -140,7 +140,7 @@ EATC Assignment/
 ├── app/
 │   └── app.py                     # Streamlit app (entry point for deployment)
 ├── src/
-│   ├── features.py                # URL → 27 engineered features (shared)
+│   ├── features.py                # URL → 25 engineered features (shared)
 │   ├── explain.py                 # features → human-readable risk factors
 │   ├── predict.py                 # shared inference logic (app + tests)
 │   ├── data_prep.py                # builds processed dataset + EDA charts
@@ -196,8 +196,6 @@ The app will open at `http://localhost:8501`.
    no extra configuration needed (it will *not* install `requirements-dev.txt`,
    which is intentional; see Section 6).
 6. Click **Deploy**. First build takes 2–5 minutes.
-7. Copy the resulting `https://<your-app>.streamlit.app` URL into Section 1 of this
-   README and into the report's Deployment section.
 
 Full step-by-step screenshots and troubleshooting notes are in the written report
 (Section: Application Deployment).
