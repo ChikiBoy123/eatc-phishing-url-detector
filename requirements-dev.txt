@@ -1,0 +1,9 @@
+# Additional dependencies needed to re-run data prep / training / EDA / tests
+# locally. Not installed on Streamlit Cloud (kept out of requirements.txt to
+# keep the deployed app's build lean and fast).
+-r requirements.txt
+tensorflow==2.21.0
+matplotlib==3.9.2
+seaborn==0.13.2
+pyarrow==16.1.0
+pytest==7.4.4

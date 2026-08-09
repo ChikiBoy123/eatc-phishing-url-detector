@@ -1,0 +1,12 @@
+# Runtime dependencies for the deployed Streamlit app (app/app.py).
+# Deliberately excludes TensorFlow/matplotlib/seaborn (training-only, see
+# requirements-dev.txt) to keep Streamlit Cloud build times and memory
+# footprint small - the deployed app only needs to load a scikit-learn/
+# XGBoost model and render pre-generated chart images.
+streamlit==1.37.1
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+xgboost==3.0.2
+joblib==1.4.2
+plotly==5.24.1

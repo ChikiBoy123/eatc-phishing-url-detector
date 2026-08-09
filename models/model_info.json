@@ -1,0 +1,42 @@
+{
+  "production_model": "XGBoost",
+  "production_model_key": "xgboost",
+  "uses_scaled_features": false,
+  "feature_names": [
+    "url_length",
+    "hostname_length",
+    "path_length",
+    "num_dots_url",
+    "num_dots_hostname",
+    "num_hyphens",
+    "num_underscores",
+    "num_slashes",
+    "num_digits",
+    "digit_ratio",
+    "num_special_chars",
+    "has_at_symbol",
+    "has_ip_host",
+    "num_subdomains",
+    "is_https",
+    "has_https_token_in_path",
+    "uses_url_shortener",
+    "suspicious_tld",
+    "suspicious_keyword_count",
+    "num_query_params",
+    "has_port",
+    "hostname_entropy",
+    "longest_word_length",
+    "starts_with_www",
+    "path_depth",
+    "has_double_slash_redirect",
+    "digit_letter_ratio_hostname"
+  ],
+  "test_metrics": {
+    "model": "XGBoost",
+    "accuracy": 0.8667,
+    "precision": 0.8894,
+    "recall": 0.8428,
+    "f1": 0.8655,
+    "roc_auc": 0.9369
+  }
+}

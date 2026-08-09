@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,roc_auc
+Logistic Regression,0.7311,0.7903,0.6419,0.7084,0.8158
+Random Forest,0.8444,0.8878,0.7948,0.8387,0.9272
+XGBoost,0.8667,0.8894,0.8428,0.8655,0.9369
+Keras MLP (Deep Learning),0.86,0.8915,0.8253,0.8571,0.9287
