@@ -95,6 +95,20 @@ def extract_url_features(url: str) -> dict:
     training dataset.
     """
     raw = (url or "").strip()
+    temp_parsed = urlparse(_ensure_scheme(raw))
+
+    temp_parsed = urlparse(_ensure_scheme(raw))
+
+# Normalize root URLs so example.com and example.com/ are treated identically
+# by converting both to the trailing-slash form.
+    if (
+        temp_parsed.path in ("", "/")
+        and not temp_parsed.query
+        and not temp_parsed.fragment
+        and not raw.endswith("/")
+    ):
+        raw = raw + "/"
+
     had_scheme = bool(re.match(r"^[a-zA-Z][a-zA-Z0-9+\-.]*://", raw))
     parsed = urlparse(_ensure_scheme(raw))
 
